@@ -1,10 +1,10 @@
 class Ipcheck < Formula
   desc "Lightweight Bash CLI for IP geolocation using geojs.io"
   homepage "https://github.com/vespovios/ipcheck-cli"
-  url "https://github.com/vespovios/ipcheck-cli/archive/refs/tags/v0.7.3.tar.gz"
-  sha256 "5af93253c8f4bab8bf4b36f1ae4989874d767876704342cff47746e1d9bf6740"
+  url "https://github.com/vespovios/ipcheck-cli/archive/refs/tags/v0.8.0.tar.gz"
+  version "0.8.0"
+  sha256 "fc82158ee75ac48003ceb138e6a443a394424e2d344accd1c025c8c80fccb1e4"
   license "MIT"
-  version "0.7.3"
 
   depends_on "curl"
   depends_on "jq"
@@ -18,4 +18,3 @@ class Ipcheck < Formula
     system "#{bin}/ipcheck", "--help"
   end
 end
-
